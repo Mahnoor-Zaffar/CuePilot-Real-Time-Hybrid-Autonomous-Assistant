@@ -1,4 +1,4 @@
-# cuePilot
+# CuePilot
 
 [![CI](https://github.com/Mahnoor-Zaffar/CuePilot-Real-Time-Hybrid-Autonomous-Assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/Mahnoor-Zaffar/CuePilot-Real-Time-Hybrid-Autonomous-Assistant/actions/workflows/ci.yml)
 ![python](https://img.shields.io/badge/python-3.11%20%7C%203.12-3776ab?logo=python&logoColor=white)
@@ -10,6 +10,8 @@ A real-time desktop copilot that streams grounded answers over a single full-dup
 WebSocket. Electron/React client, FastAPI gateway, hybrid **BM25 + pgvector** retrieval,
 streamed tool calling, and first-class handling of backpressure, cancellation, reconnect,
 and infrastructure loss.
+
+[Case study](https://www.mahnoorzaffar.dev/#case-cuepilot)
 
 The thesis: real-time AI is a **transport and retrieval problem** before it is a prompt
 problem. Tokens arrive out of order or not at all, clients are slower than models, providers
